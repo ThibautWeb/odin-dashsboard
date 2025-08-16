@@ -3,5 +3,30 @@
   /* font-size: 0; remove inline-block space for buttons, set font-size when required? */
 }
 
-body {
+.dashboard {
+  display: grid;
+  grid-template-areas:
+    "nav header header"
+    "nav main aside"
 }
+
+nav {
+  grid-area: nav;
+  background-color: #22AAEE;
+}
+
+header {
+  grid-area: header;
+}
+
+main {
+  grid-area: main;
+  background-color: #DDDDDD;
+}
+
+aside {
+  grid-area: aside;
+  background-color: #DDDDDD;
+}
+
+main article
