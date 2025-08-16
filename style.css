@@ -1,0 +1,7 @@
+* {
+  border: 1px solid red;
+  /* font-size: 0; remove inline-block space for buttons, set font-size when required? */
+}
+
+body {
+}
